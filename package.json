@@ -1,0 +1,14 @@
+{
+  "name": "@unsonet/infinite-loop-detector",
+  "version": "0.1.0",
+  "type": "commonjs",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "dependencies": {
+    "tslib": "^2.3.0"
+  },
+  "peerDependencies": {
+     "espree": "10.3.0",
+     "escodegen": "^2.1.0"
+  }
+}
